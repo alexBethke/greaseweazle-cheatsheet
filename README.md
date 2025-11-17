@@ -5,6 +5,9 @@ Handy commands for the greaseweazle.
 Theses commands will work when executed from within your `greaseweazle` folder and the examples assume, your disk images reside in a subfolder called `Disks`. Replace the filenames accordingly.
 
 ## Reading
+### Atari ST
+#### Read ST Single Sided Disk
+`gw read --format=ibm.360 Disks\test.st`
 ### Macintosh
 #### Read Macintosh 400k Disk
 `gw read --format=mac.400 Disks\test.img`
@@ -15,10 +18,10 @@ Theses commands will work when executed from within your `greaseweazle` folder a
 ### PC
 #### Read PC HD Disk
 `gw read --format=ibm.1440 Disks\test.img`
-### Atari ST
-#### Read ST Single Sided Disk
-`gw read --format=ibm.360 Disks\test.st`
 ## Writing
+### Atari ST
+#### Write ST Single Sided Disk
+`gw write --format=ibm.360 Disks\test.st`
 ### Macintosh
 #### Write Macintosh 400k Disk
 `gw write --format=mac.400 Disks\test.img`
@@ -29,6 +32,3 @@ Theses commands will work when executed from within your `greaseweazle` folder a
 ### PC
 #### Write PC HD Disk
 `gw write --format=ibm.1440 Disks\test.img`
-### Atari ST
-#### Write ST Single Sided Disk
-`gw write --format=ibm.360 Disks\test.st`
